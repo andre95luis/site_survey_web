@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Site Survey Wi-Fi</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="left">
+      <label class="btn">
+        Carregar planta
+        <input type="file" id="floorplan-input" accept="image/*" hidden>
+      </label>
+
+      <label>
+        SSID alvo:
+        <input type="text" id="ssid-input" placeholder="Nome da rede (opcional)">
+      </label>
+    </div>
+
+    <div class="right">
+      <button id="clear-btn">Limpar medições</button>
+      <button id="export-btn">Exportar CSV</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="canvas-container">
+      <canvas id="floorplan-canvas"></canvas>
+      <div id="canvas-hint">Carregue uma planta e clique nos pontos para medir.</div>
+    </div>
+
+    <div class="sidebar">
+      <h3>Medições</h3>
+      <ul id="measurements-list"></ul>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
